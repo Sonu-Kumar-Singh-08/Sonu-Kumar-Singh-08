@@ -131,7 +131,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Sonu-Kumar-Singh-08/Sonu-Kumar-Singh-08/activity-output/activity-graph.svg" alt="GitHub Activity Graph" width="100%"/>
+  <img src="https://raw.githubusercontent.com/Sonu-Kumar-Singh-08/Sonu-Kumar-Singh-08/output/activity-graph.svg" alt="GitHub Activity Graph" width="100%"/>
 </p>
 
 <br>
