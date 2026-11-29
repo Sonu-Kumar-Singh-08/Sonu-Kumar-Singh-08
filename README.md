@@ -1,3 +1,4 @@
+
 [![MasterHead](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)](https://github.com/Sonu-Kumar-Singh-08)
 
 <h1 align="center">Hi 👋, I'm Sonu Kumar Singh</h1>
@@ -107,7 +108,7 @@
 
 <p align="center">
   <img width="380" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=Sonu-Kumar-Singh-08&show_icons=true&bg_color=1B2119&border_color=30392D&title_color=8BC34A&text_color=F5F7F2&icon_color=B7E66A&card_width=380"/>
-  <img width="380" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sonu-Kumar-Singh-08&layout=compact&langs_count=8&bg_color=1B2119&border_color=30392D&title_color=8BC34A&text_color=F5F7F2&card_width=380"/>
+  <img width="380" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sonu-Kumar-Singh-08&layout=compact&langs_count=8&bg_color=1B2119&border_color=30392D&title_color=8BC34A&text_color=F5F7F2&card_width=380"/>
 </p>
 
 <br>
